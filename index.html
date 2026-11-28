@@ -1,0 +1,401 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>معرض يزيد بن شملان وإخوانه</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    min-height: 100vh;
+    padding: 25px 15px;
+    background: linear-gradient(145deg, #102F2B, #1C5547, #367B65);
+}
+
+/* Main Container */
+.container {
+    width: 100%;
+    max-width: 850px;
+    margin: auto;
+    background: #FFFFFF;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,.25);
+}
+
+/* Header */
+.header {
+    background: #123B35;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: white;
+    color: #167B5B;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+    font-weight: bold;
+    margin: auto auto 15px;
+}
+
+.header h1 {
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #C8DDD4;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+/* Navigation */
+.nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 18px;
+    background: #F1F7F2;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #29483B;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.nav a:hover {
+    color: #167B5B;
+}
+
+/* Welcome */
+.welcome {
+    text-align: center;
+    padding: 35px 20px 20px;
+}
+
+.welcome h2 {
+    color: #183D34;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.welcome p {
+    color: #82918A;
+    font-size: 14px;
+    line-height: 2;
+}
+
+/* Products */
+.products {
+    padding: 20px 25px 35px;
+}
+
+.section-title {
+    text-align: center;
+    color: #183D34;
+    font-size: 21px;
+    margin-bottom: 25px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.product {
+    background: #F4F7F4;
+    border: 1px solid #DFE8E1;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.09);
+}
+
+.product img {
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 15px;
+    text-align: center;
+}
+
+.product-info h3 {
+    color: #29483B;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.product-info p {
+    color: #82918A;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.price {
+    display: block;
+    color: #167B5B;
+    font-weight: bold;
+    margin-bottom: 13px;
+}
+
+.product-info button {
+    width: 100%;
+    padding: 11px;
+    background: #167B5B;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.product-info button:hover {
+    background: #105D45;
+}
+
+/* About */
+.about {
+    margin: 0 25px 25px;
+    padding: 22px;
+    background: #F1F7F2;
+    border-radius: 15px;
+    text-align: center;
+    line-height: 2;
+}
+
+.about h2 {
+    color: #183D34;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.about p {
+    color: #537568;
+    font-size: 14px;
+}
+
+/* Contact */
+.contact {
+    text-align: center;
+    padding: 20px 25px 35px;
+}
+
+.contact h2 {
+    color: #183D34;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    color: #82918A;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.contact a {
+    display: inline-block;
+    background: #167B5B;
+    color: white;
+    padding: 13px 30px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact a:hover {
+    background: #105D45;
+}
+
+/* Footer */
+.footer {
+    padding: 20px;
+    text-align: center;
+    color: #C8DDD4;
+    background: #123B35;
+    font-size: 12px;
+    line-height: 2;
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+    .header h1 {
+        font-size: 22px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nav {
+        gap: 15px;
+    }
+
+    .products {
+        padding: 20px 18px 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <div class="header">
+        <div class="logo">يزيد</div>
+        <h1>معرض يزيد بن شملان وإخوانه</h1>
+        <p>YAZID BIN SHAMLan & BROTHERS</p>
+    </div>
+
+    <!-- Navigation -->
+    <div class="nav">
+        <a href="#home">الرئيسية</a>
+        <a href="#products">المنتجات</a>
+        <a href="#about">من نحن</a>
+        <a href="#contact">تواصل معنا</a>
+    </div>
+
+    <!-- Welcome -->
+    <section class="welcome" id="home">
+        <h2>مرحباً بكم في معرضنا 🤍</h2>
+        <p>
+            الجودة والتميز والثقة في مكان واحد.
+            <br>
+            اكتشف منتجاتنا واختر ما يناسب احتياجاتك.
+        </p>
+    </section>
+
+    <!-- Products -->
+    <section class="products" id="products">
+
+        <h2 class="section-title">منتجاتنا</h2>
+
+        <div class="product-grid">
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
+                     alt="سماعات">
+                <div class="product-info">
+                    <h3>سماعات رأس</h3>
+                    <p>جودة وأناقة</p>
+                    <span class="price">25,000 ريال</span>
+                    <button onclick="order('سماعات رأس')">
+                        اطلب الآن
+                    </button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
+                     alt="ساعة">
+                <div class="product-info">
+                    <h3>ساعة أنيقة</h3>
+                    <p>تصميم عصري</p>
+                    <span class="price">35,000 ريال</span>
+                    <button onclick="order('ساعة أنيقة')">
+                        اطلب الآن
+                    </button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1503602642458-232111445657?w=600"
+                     alt="كرسي">
+                <div class="product-info">
+                    <h3>كرسي عصري</h3>
+                    <p>راحة وجودة</p>
+                    <span class="price">45,000 ريال</span>
+                    <button onclick="order('كرسي عصري')">
+                        اطلب الآن
+                    </button>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=600"
+                     alt="حذاء">
+                <div class="product-info">
+                    <h3>حذاء رياضي</h3>
+                    <p>أناقة وراحة</p>
+                    <span class="price">20,000 ريال</span>
+                    <button onclick="order('حذاء رياضي')">
+                        اطلب الآن
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2>من نحن</h2>
+        <p>
+            معرض يزيد بن شملان وإخوانه.
+            نسعى لتقديم أفضل المنتجات لعملائنا،
+            مع الاهتمام بالجودة والثقة وحسن التعامل.
+        </p>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2>تواصل معنا</h2>
+        <p>يسعدنا استقبال استفساراتكم وطلباتكم</p>
+
+        <a href="https://wa.me/967XXXXXXXXX" target="_blank">
+            تواصل عبر واتساب
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <div class="footer">
+        معرض يزيد بن شملان وإخوانه
+        <br>
+        جميع الحقوق محفوظة © 2026
+    </div>
+
+</div>
+
+<script>
+function order(productName) {
+
+    const phone = "967XXXXXXXXX";
+
+    const message = "السلام عليكم، أريد طلب: " + productName;
+
+    const url = "https://wa.me/" + phone +
+                "?text=" + encodeURIComponent(message);
+
+    window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
